@@ -1,0 +1,35 @@
+
+.box .caption{
+    --space-value:7px;
+    bottom:var(--space-value);
+    left: var(--space-value);
+    right:var(--space-value);
+    background-color:white;
+    padding: var(--space-value);
+    transform: translateY( calc( 100% + var(--space-value) ) );
+    transition: .5s;
+    
+}
+.box:hover .caption{
+transform: translateY(0);
+}
+
+figure img{
+    height: 280px;
+}
+@media screen and (max-width:992px) {
+    figure img{
+        height: 240px;
+    }
+    
+}
+.ineer_photo{
+    background-image: url(../photo/Guitar.png);
+    width: 40%;
+    height: 350px;
+    background-size: 100% 100%;
+
+ }
+ .ineer_photo i{
+    cursor: pointer;
+}
